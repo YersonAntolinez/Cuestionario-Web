@@ -15,7 +15,7 @@ function Login({ onLogin }) {
     setIsLoading(true)
     setError('')
     setTimeout(() => {
-      if (username === 'admin' && password === '5678') {
+      if (username === 'admin' && password === '1234') {
         onLogin('admin', 'admin', 'admin')
       } else {
         setError('Credenciales de administrador incorrectas')
