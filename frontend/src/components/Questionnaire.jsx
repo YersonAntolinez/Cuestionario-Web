@@ -1,8 +1,8 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useCallback } from 'react'
 import questions from '../data/questions'
 import { calcularResultados } from '../utils/scoring'
 
-function Questionnaire({ user, onFinish }) {
+function Questionnaire({ onFinish }) {
   const [current, setCurrent] = useState(0)
   const [respuestas, setRespuestas] = useState({})
   const [selected, setSelected] = useState(null)
@@ -14,7 +14,7 @@ function Questionnaire({ user, onFinish }) {
     setSelected(valor)
   }
 
-  const handleNext = () => {
+  const handleNext = useCallback(() => {
     if (selected === null) return
     const nuevasRespuestas = { ...respuestas, [pregunta.id]: selected }
     setRespuestas(nuevasRespuestas)
@@ -24,9 +24,9 @@ function Questionnaire({ user, onFinish }) {
       setSelected(null)
     } else {
       const resultados = calcularResultados(nuevasRespuestas, questions)
-      onFinish(resultados)
+      onFinish(resultados, nuevasRespuestas)
     }
-  }
+  }, [selected, current, respuestas, pregunta, onFinish])
 
   const handlePrev = () => {
     if (current === 0) return

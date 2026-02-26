@@ -1,5 +1,4 @@
 const questions = [
-  { id: 1,  texto: "Generalmente no me acerco a los problemas en forma creativa.", rol: "b", invertida: true },
   { id: 2,  texto: "Me gusta probar y luego revisar mis ideas antes de generar la solución o el producto final.", rol: "c", invertida: false },
   { id: 3,  texto: "Me gusta tomarme el tiempo para clarificar la naturaleza exacta del problema.", rol: "a", invertida: false },
   { id: 4,  texto: "Disfruto de tomar los pasos necesarios para poner mis ideas en acción.", rol: "d", invertida: false },
@@ -13,7 +12,7 @@ const questions = [
   { id: 12, texto: "Transformar ideas en acción no es lo que disfruto más.", rol: "d", invertida: true },
   { id: 13, texto: "Me gusta superar el criterio que puede usarse para identificar la mejor opción o solución.", rol: "c", invertida: false },
   { id: 14, texto: "Disfruto de pasar tiempo profundizando el análisis inicial del problema.", rol: "b", invertida: false },
-  { id: 15, texto: "Por naturaleza no paso mucho tiempo defiendo el problema exacto a resolver.", rol: "a", invertida: true },
+  { id: 15, texto: "Por naturaleza no paso mucho tiempo definiendo el problema exacto a resolver.", rol: "a", invertida: true },
   { id: 16, texto: "Me gusta entender una situación al mirar el panorama general.", rol: "b", invertida: false },
   { id: 17, texto: "Disfruto trabajar en problemas mal definidos y novedosos.", rol: "b", invertida: false },
   { id: 18, texto: "Cuando trabajo en un problema, me gusta encontrar la mejor forma de enunciarlo.", rol: "a", invertida: false },
